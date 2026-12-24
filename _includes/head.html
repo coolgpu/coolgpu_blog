@@ -5,26 +5,35 @@
   {%- seo -%}
   <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}">
   <style>
-  /* Outer container: handles scrolling and stays within the phone screen */
-  mjx-container[display="true"],
-  .MathJax_Display {
-    display: block;
-    overflow-x: auto;
-    overflow-y: hidden;
-    max-width: 100%;
-    -webkit-overflow-scrolling: touch;
-  }
+    /* 1. Keep the page itself from scrolling horizontally */
+    .post-content {
+      overflow-x: hidden;
+    }
+  
+    /* 2. Force the MathJax display block to scroll internally, not overflow */
+    .MathJax_Display,
+    mjx-container[display="true"],
+    div.highlighter-rouge,
+    .math-display {
+      display: block !important;
+      overflow-x: auto !important;
+      overflow-y: hidden !important;
+      max-width: 100% !important;
+      box-sizing: border-box !important;
+      -webkit-overflow-scrolling: touch;
+    }
+  
+    /* 3. Ensure the gray background is painted on the full width of the inner equation */
+    .MathJax_Display > .MathJax,
+    mjx-container[display="true"] > mjx-math {
+      display: inline-block !important;
+      min-width: 100%;
+      width: max-content !important;
+      box-sizing: border-box;
+      padding: 0.4em 0.8em;
+      background-color: #f5f5f5;
+    }
+  </style>
 
-  /* Inner equation: stretches the background to the full scrolled width */
-  mjx-container[display="true"] > mjx-math,
-  .MathJax_Display > .MathJax {
-    display: inline-block;
-    min-width: 100%;
-    width: max-content;
-    box-sizing: border-box;
-    padding: 0.6em 1em;
-    background-color: #f5f5f5; /* Adjust to match your theme's block color */
-  }
-</style>
   {% include mathjax.html %}
 </head>
