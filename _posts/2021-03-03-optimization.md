@@ -372,7 +372,7 @@ else:  # do the same job using Torch built-in autograd and optim
 </p> 
 
 <p align="center">
-<video width="640" height="640" controls>
+<video width="640" height="640" autoplay loop muted playsinline controls>
 <source src="{{ "/assets/images/Part4_Video1.mp4" | relative_url }}" type="video/mp4">
 </video> 
 <br>Figure 11 Animation of the 4 optimizers’ update paths from the starting point to the minimum loss. 
