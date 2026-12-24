@@ -194,7 +194,7 @@ author: Xiyun Song, PhD
 <p> Animation of the path searching processes is illustrated in Figure 9, which also tells the stories about the Figures above. </p>
 
 <p align="center">
-<video width="640" height="640" controls>
+<video width="640" height="640" autoplay loop muted playsinline controls>
 <source src="{{ "/assets/images/Part5/Part5_Fig9_Animation_SGD_Momentum_100Epoch_VariousLR.mp4" | relative_url }}" type="video/mp4">
 </video> 
 <br>Figure 9 Animation of the four optimizers’ update paths from the starting point to the minimum loss using different learning rates. 
@@ -213,7 +213,7 @@ author: Xiyun Song, PhD
 </p> 
 
 <p align="center">
-<video width="640" height="640" controls>
+<video width="640" height="640" autoplay loop muted playsinline controls>
 <source src="{{ "/assets/images/Part5/Part5_Fig12_Animation_SGD_Momentum_increasedEpoch.mp4" | relative_url }}" type="video/mp4">
 </video> 
 <br>Figure 12 Animation of the SGD-Momentum training paths to converge with additional epochs. 
@@ -276,7 +276,7 @@ for t in range(epoch):
 <p> Animation in Figure 14 illustrates how the <code class="python">MultiStepLR</code> scheduler helped converge fast while avoiding over-shooting. The changes in the learning rate can be monitored by accessing <code class="python">optimizer.param_groups[0]['lr']</code>. Figure 15 shows the decay of the learning rates due to the use of the schedulers for first 30 updates in Case 3 and Case 4, respectively. The source code used in this section can be found on GitHub for <a href="https://github.com/coolgpu/Demo_HyperParameters_and_Schedulers/blob/main/Sect3.2_Ellipse_regression_Scheduler.py">data generation using Adam optimization</a>, and <a href="https://github.com/coolgpu/Demo_HyperParameters_and_Schedulers/blob/main/Sect3.2_Animation_of_Adam_Scheduler.py"> plot & animation </a>. The corresponding raw data and results can be found <a href="https://github.com/coolgpu/Demo_HyperParameters_and_Schedulers/tree/main/results">here</a>.</p>
 
 <p align="center">
-<video width="640" height="640" controls>
+<video width="640" height="640" autoplay loop muted playsinline controls>
 <source src="{{ "/assets/images/Part5/Part5_Fig14_Animation_Adam_w_MultiStepLR_Scheduler.mp4" | relative_url }}" type="video/mp4">
 </video> 
 <br>Figure 14 Animation of the training paths using Adam optimizer with and without the MultiStepLR schedulers. 
@@ -321,7 +321,7 @@ scheduler = torch.optim.lr_scheduler.MultiplicativeLR(optimizer, lr_lambda=lambd
 <p> The results are illustrated in Figure 16. We can also check the changes of learning rate in the log file. The source code used in this section can be found on GitHub for <a href="https://github.com/coolgpu/Demo_HyperParameters_and_Schedulers/blob/main/Sect3.3_Ellipse_regression_Scheduler.py">data generation using Adam optimization</a>, and <a href="https://github.com/coolgpu/Demo_HyperParameters_and_Schedulers/blob/main/Sect3.3_Animation_of_Adam_Scheduler.py"> plot & animation </a>. The corresponding raw data and results can be found <a href="https://github.com/coolgpu/Demo_HyperParameters_and_Schedulers/tree/main/results">here</a> </p>
 
 <p align="center">
-<video width="640" height="640" controls>
+<video width="640" height="640" autoplay loop muted playsinline controls>
 <source src="{{ "/assets/images/Part5/Part5_Fig16_Animation_Adam_w_MultiplicativeLR_Scheduler.mp4" | relative_url }}" type="video/mp4">
 </video> 
 <br>Figure 16 Animation of the training paths using Adam optimizer with and without the MultiplicativeLR schedulers. 
