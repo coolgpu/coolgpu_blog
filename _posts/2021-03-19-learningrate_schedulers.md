@@ -143,7 +143,7 @@ author: Xiyun Song, PhD
 <p> Animation of how the 4 optimizers search the path from the starting point to the target point (corresponding to the minimum loss) is illustrated in Figure 3. We can see from the animation that the green curve (Adam) is slower from the beginning than the others, matching the observation in the 1st bullet above. The red curve (SGD with momentum) does overshoot and bypass the target and then has to turn around, also matching the 3rd bullet above. The purple curve (RMSprop) does keep jumping around the target point after it approaches the minimum loss point, which matches the 4th bullet discussion above.  </p>
 
 <p align="center">
-<video width="640" height="640" controls>
+<video width="640" height="640" autoplay loop muted playsinline controls>
 <source src="{{ "/assets/images/Part5/Part5_Fig3_Animation_of_loss_vs_TrainingUpdates.mp4" | relative_url }}" type="video/mp4">
 </video> 
 <br>Figure 3 Animation of the four optimizers’ update paths from the starting point to the minimum loss. 
