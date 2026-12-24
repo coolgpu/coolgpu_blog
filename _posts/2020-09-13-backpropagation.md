@@ -1,7 +1,7 @@
 ---
 layout: post
 mathjax: true
-title:  "Understanding Artificial Neural Networks with Hands-on Experience - Part 0. Backpropagation with Step-by-Step Derivation and Custom Implementations"
+title:  "Understanding Artificial Neural Networks with Hands-on Experience - Part 1. Backpropagation with Step-by-Step Derivation and Custom Implementations"
 date:   2020-09-13 21:46:41 -0700
 categories: github pages
 author: Xiyun Song, PhD
