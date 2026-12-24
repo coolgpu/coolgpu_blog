@@ -5,21 +5,26 @@
   {%- seo -%}
   <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}">
   <style>
-    /* For MathJax v3 */
-    mjx-container[display="true"] {
-      overflow-x: auto;
-      overflow-y: hidden;
-      max-width: 100%;
-      padding: 0.5em 0;
-    }
+  /* Outer container: handles scrolling and stays within the phone screen */
+  mjx-container[display="true"],
+  .MathJax_Display {
+    display: block;
+    overflow-x: auto;
+    overflow-y: hidden;
+    max-width: 100%;
+    -webkit-overflow-scrolling: touch;
+  }
 
-    /* For MathJax v2 */
-    .MathJax_Display {
-      overflow-x: auto;
-      overflow-y: hidden;
-      max-width: 100%;
-      padding: 0.5em 0;
-    }
-  </style>
+  /* Inner equation: stretches the background to the full scrolled width */
+  mjx-container[display="true"] > mjx-math,
+  .MathJax_Display > .MathJax {
+    display: inline-block;
+    min-width: 100%;
+    width: max-content;
+    box-sizing: border-box;
+    padding: 0.6em 1em;
+    background-color: #f5f5f5; /* Adjust to match your theme's block color */
+  }
+</style>
   {% include mathjax.html %}
 </head>
