@@ -18,7 +18,8 @@ layout: default
         <span class="post-meta">{{ post.date | date: date_format }}</span>
         <h3>
           <a class="post-link" href="{{ post.url | relative_url }}">
-            {{ post.title | escape }}
+            {% comment %}{{ post.title | escape }}{% endcomment %}
+            {{ post.title | escape | replace: " - Part ", "<br><span style='font-size: 0.85em; opacity: 0.8;'>Part " }}{% if post.title contains " - Part " %}</span>{% endif %}
           </a>
         </h3>
         {%- if site.show_excerpts -%}
