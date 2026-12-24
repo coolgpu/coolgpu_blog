@@ -1,7 +1,7 @@
 ---
 layout: post
 mathjax: true
-title:  "Understanding Artificial Neural Networks with Hands-on Experience - Part 5. Hyper-Parameter Learning Rate and Schedulers"
+title:  "Understanding Artificial Neural Networks with Hands-on Experience - Part 6. Hyper-Parameter Learning Rate and Schedulers"
 date:   2021-03-19 22:00:00 -0700
 categories: github pages
 author: Xiyun Song, PhD
