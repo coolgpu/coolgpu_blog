@@ -5,7 +5,13 @@ date:   2020-09-12 16:18:41 -0700
 categories: jekyll update
 author: Xiyun Song
 ---
-Spent a couple of quiet days off during the 2020 pandemic putting together a home to wrap up and share technical notes, experiments, and takeaways from a few years earlier (2017–2018) in a clean, accessible format. Here’s what went into getting the setup running:
+
+Spent a couple of quiet days off during the 2020 pandemic putting together a home to wrap up and share technical notes, experiments, and takeaways from a few years earlier (2017–2018) in a clean, accessible format.
+
+While modern ML/DL tools make it easy to treat models as black boxes, peeking under the hood still pays off — it builds sharper intuition and makes debugging, tuning, and customizing far more straightforward. That’s the main spirit behind the posts here.
+
+Here’s what went into getting the setup running:
+
 * **Frontend & layout:** Customizing HTML, CSS, and JavaScript for the site.
 * **Math rendering:** Integrating MathJax and building a workflow to convert Microsoft Word equations into clean, web-ready LaTeX.
 * **Hosting & static site generation:** Configuring Jekyll and deploying via Git and GitHub Pages.
