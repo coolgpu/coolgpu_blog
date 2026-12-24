@@ -7,10 +7,11 @@ categories: github pages
 author: Xiyun Song, PhD
 ---
 
-<p>Time flies. In the last post from September 2020, we discussed convolution for neural networks and how to implement its forward and backward propagations. In this post, we will talk about transposed convolution, the 3<sup>rd</sup> part of the series.</p>
+<p>Time flies. In the last post from September 2020, we discussed convolution for neural networks and how to implement its forward and backward propagations. In this post, we will talk about transposed convolution, the 4<sup>th</sup> part of the series.</p>
 
 
 <ul>
+	<li><a href="https://coolgpu.github.io/coolgpu_blog/github/pages/2020/09/14/backpropagation.html">Backpropagation </a></li>
 	<li><a href="https://coolgpu.github.io/coolgpu_blog/github/pages/2020/09/22/matrixmultiplication.html">Matrix Multiplication, Its Gradients and Custom Implementations</a></li>
 	<li><a href="https://coolgpu.github.io/coolgpu_blog/github/pages/2020/10/04/convolution.html">Convolution, Its Gradients and Custom Implementations </a></li>
 	<li><a href="https://coolgpu.github.io/coolgpu_blog/github/pages/2021/02/18/transposed_convolution.html">Transposed Convolution and Custom Implementations (this post)</a></li>
